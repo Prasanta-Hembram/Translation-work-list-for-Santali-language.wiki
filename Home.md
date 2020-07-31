@@ -1,1 +1,1 @@
-Welcome to the Translation-work-list-for-Santali-language wiki! [Text1](Text1)
+Welcome to the Translation-work-list-for-Santali-language wiki! [Test1](Test1)
